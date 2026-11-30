@@ -25,6 +25,19 @@ Este repositório público entrega a interface compilada pelo GitHub Pages. O lo
 
 Para guardar uma cópia dos registros e das fotos deste navegador, use **Perfil → Backup e exportação**.
 
+## Imagens dos exercícios
+
+Na Musculação A e na Biblioteca, toque em **Ver movimento** para ampliar as posições. As ilustrações abaixo são de Everkinetic, obtidas no Wikimedia Commons e distribuídas como PNG redimensionado sob a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+| Exercício | Arquivos originais |
+| --- | --- |
+| Supino com halteres | [Posição inicial](https://commons.wikimedia.org/wiki/File:Bench_press_dumbbell_2.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Bench_press_dumbbell_1.svg) |
+| Desenvolvimento com halteres | [Posição inicial](https://commons.wikimedia.org/wiki/File:Dumbbell_shoulder_press_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Dumbbell_shoulder_press_2.svg) |
+| Rosca direta com barra | [Posição inicial](https://commons.wikimedia.org/wiki/File:Bicep_curls_with_barbell_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Bicep_curls_with_barbell_2.svg) |
+| Tríceps testa | [Posição inicial](https://commons.wikimedia.org/wiki/File:Lying_triceps_press_with_barbell_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Lying_triceps_press_with_barbell_2.svg) |
+
+A imagem da remada com elástico é uma ilustração gerada para o app. A demonstração em vídeo está disponível na [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/seated-row/vid-20084669).
+
 ## Como a publicação funciona
 
 A compilação é gerada no repositório privado **MyPerformance** e publicada aqui no branch `main`. O GitHub Pages serve esse branch a partir da raiz. Mudanças na interface e no comportamento do app são feitas no código-fonte antes de gerar uma nova versão.
