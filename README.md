@@ -13,8 +13,8 @@ Este repositório público entrega a interface compilada pelo GitHub Pages. O lo
 | Onde | O que fica |
 | --- | --- |
 | **GitHub Pages** | HTML, JavaScript e CSS compilados, ícones, manifesto e arquivos para abertura offline. |
-| **Firebase** | Autenticação e sincronização de treinos, planos, dieta, medidas, metas, perfil e configurações. |
-| **Navegador** | Fotos e arquivos anexos. Em aparelho pessoal, também pode guardar o cache dos registros para uso offline. |
+| **Firebase** | Autenticação e sincronização de treinos, planos, dieta, fotos de refeições, medidas, metas, perfil e configurações. |
+| **Navegador** | Fotos originais e demais anexos. Em aparelho pessoal, também pode guardar o cache dos registros para uso offline. |
 
 ## Usar no iPhone
 
@@ -24,6 +24,10 @@ Este repositório público entrega a interface compilada pelo GitHub Pages. O lo
 4. Abra **Treinos** e aguarde o planejamento carregar. Quando você registrar séries offline, as alterações serão sincronizadas assim que a conexão voltar.
 
 Se usava o app antes da sincronização, abra **Perfil → Backup e exportação → Importar dados deste aparelho** no navegador onde já registrava os dados. Comece pelo aparelho principal. Para guardar uma cópia dos registros e das fotos deste navegador, use **Baixar backup** na mesma tela.
+
+## Fotos das refeições
+
+As fotos novas sincronizam ao salvar a refeição. Para enviar fotos anteriores, abra **Dieta → Sincronizar fotos deste aparelho** no navegador onde elas foram adicionadas. No outro aparelho, entre com a mesma conta e abra a refeição com internet. A sincronização da foto e a autorização de envio para análise por IA são independentes.
 
 ## Imagens dos exercícios
 
