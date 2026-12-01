@@ -27,7 +27,7 @@ Se usava o app antes da sincronização, abra **Perfil → Backup e exportação
 
 ## Fotos das refeições
 
-As fotos novas sincronizam ao salvar a refeição. Para enviar fotos anteriores, abra **Dieta → Sincronizar fotos deste aparelho** no navegador onde elas foram adicionadas. No outro aparelho, entre com a mesma conta e abra a refeição com internet. A sincronização da foto e a autorização de envio para análise por IA são independentes.
+As fotos novas sincronizam ao salvar a refeição. Para enviar fotos anteriores, abra **Dieta → Sincronizar fotos deste aparelho** no navegador onde elas foram adicionadas. Se a refeição também estiver salva só nesse navegador, ela vai junto com a foto. No outro aparelho, entre com a mesma conta e abra a refeição com internet. A sincronização da foto e a autorização de envio para análise por IA são independentes.
 
 ## Imagens dos exercícios
 
