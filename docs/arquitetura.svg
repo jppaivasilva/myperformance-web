@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="485" viewBox="0 0 800 485" role="img" aria-labelledby="title desc">
   <title id="title">Como o MyPerformance Web funciona</title>
-  <desc id="desc">O GitHub Pages serve o app no iPhone e no Mac. O Firebase controla o login e sincroniza os treinos. Demais registros ficam no navegador.</desc>
+  <desc id="desc">O GitHub Pages serve o app no iPhone e no Mac. O Firebase controla o login e sincroniza os registros. Fotos e arquivos anexos ficam no navegador.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10Z" fill="#91b9dd"/>
@@ -32,10 +32,10 @@
   <rect x="32" y="332" width="356" height="121" rx="14" fill="#172639" stroke="#344f6b"/>
   <text x="52" y="369" class="name">Firebase</text>
   <text x="52" y="397" class="detail">Login com e-mail e senha</text>
-  <text x="52" y="423" class="detail">Treinos sincronizados entre aparelhos</text>
+  <text x="52" y="423" class="detail">Registros sincronizados entre aparelhos</text>
 
   <rect x="412" y="332" width="356" height="121" rx="14" fill="#162b2a" stroke="#37675f"/>
   <text x="432" y="369" class="name">Dados deste navegador</text>
-  <text x="432" y="397" class="detail">Perfil, dieta, medidas e fotos locais</text>
-  <text x="432" y="423" class="detail">Cache de treinos em aparelho pessoal</text>
+  <text x="432" y="397" class="detail">Fotos e arquivos anexos</text>
+  <text x="432" y="423" class="detail">Cache de dados em aparelho pessoal</text>
 </svg>
