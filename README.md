@@ -13,7 +13,7 @@ Este repositório público entrega a interface compilada pelo GitHub Pages. O lo
 | Onde | O que fica |
 | --- | --- |
 | **GitHub Pages** | HTML, JavaScript e CSS compilados, ícones, manifesto e arquivos para abertura offline. |
-| **Firebase** | Autenticação e sincronização de treinos, planos, dieta, fotos de refeições, medidas, metas, perfil e configurações. |
+| **Firebase** | Autenticação e sincronização de treinos, planos, dieta, fotos de refeições, imagens de treino, medidas, metas, perfil e configurações. |
 | **Navegador** | Fotos originais e demais anexos. Em aparelho pessoal, também pode guardar o cache dos registros para uso offline. |
 
 ## Usar no iPhone
@@ -27,7 +27,9 @@ Se usava o app antes da sincronização, abra **Perfil → Backup e exportação
 
 ## Fotos das refeições
 
-As fotos novas sincronizam ao salvar a refeição. Para enviar fotos anteriores, abra **Dieta → Sincronizar fotos deste aparelho** no navegador onde elas foram adicionadas. Se a refeição também estiver salva só nesse navegador, ela vai junto com a foto. No outro aparelho, entre com a mesma conta e abra a refeição com internet. A sincronização da foto e a autorização de envio para análise por IA são independentes.
+As fotos novas sincronizam ao salvar a refeição. Para enviar fotos anteriores, abra **Dieta → Sincronizar fotos deste aparelho** no navegador onde elas foram adicionadas. Se a refeição também estiver salva só nesse navegador, ela vai junto com a foto. No outro aparelho, entre com a mesma conta e abra a refeição com internet. Para analisar a refeição, escolha fotos da galeria ou tire uma foto, toque em **Analisar fotos com IA** e confirme o envio das imagens selecionadas.
+
+Prints do Fitness anexados ao treino também sincronizam. Para os prints que já estavam no aparelho, abra o treino de origem e toque em **Sincronizar imagens deste treino**.
 
 ## Imagens dos exercícios
 
