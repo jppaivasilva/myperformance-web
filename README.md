@@ -33,7 +33,7 @@ Prints do Fitness anexados ao treino também sincronizam. Para os prints que já
 
 ## Imagens dos exercícios
 
-Na Musculação A e na Biblioteca, toque em **Ver movimento** para ampliar as posições. As ilustrações abaixo são de Everkinetic, obtidas no Wikimedia Commons e distribuídas como PNG redimensionado sob a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+No plano de treino, no registro de séries e na Biblioteca, toque em **Ver movimento** para ampliar a demonstração dos exercícios padrão. As ilustrações abaixo são de Everkinetic, obtidas no Wikimedia Commons e distribuídas como PNG redimensionado sob a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 | Exercício | Arquivos originais |
 | --- | --- |
@@ -41,6 +41,12 @@ Na Musculação A e na Biblioteca, toque em **Ver movimento** para ampliar as po
 | Desenvolvimento com halteres | [Posição inicial](https://commons.wikimedia.org/wiki/File:Dumbbell_shoulder_press_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Dumbbell_shoulder_press_2.svg) |
 | Rosca direta com barra | [Posição inicial](https://commons.wikimedia.org/wiki/File:Bicep_curls_with_barbell_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Bicep_curls_with_barbell_2.svg) |
 | Tríceps testa | [Posição inicial](https://commons.wikimedia.org/wiki/File:Lying_triceps_press_with_barbell_1.svg) · [Posição final](https://commons.wikimedia.org/wiki/File:Lying_triceps_press_with_barbell_2.svg) |
+
+Outras ilustrações da biblioteca foram selecionadas da RepDB para uso no app. [Exercise data by RepDB (repdb.co)](https://repdb.co) · [Licença](https://github.com/RepDB/exercise-dataset/blob/main/LICENSE-DATA.md).
+
+As ilustrações de Dead Bug são de Bryl Lim, do Workout Guide, convertidas para PNG com fundo colorido. [Fonte](https://bryllim.github.io/workout-guide/exercises/dead-bug/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+A foto do elíptico é de David Rush, da Marinha dos EUA, e está em domínio público. [Arquivo original no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_061023-N-0879R-003_Commanders_may_now_authorize_the_elliptical_trainer_as_an_alternative_testing_option_for_the_cardio_portion_of_the_Physical_Readiness_Test%27s_(PRT)_1.5_mile_run_beginning_with_the_Spring_2007_physical.jpg).
 
 A imagem da remada com elástico é uma ilustração gerada para o app. A demonstração em vídeo está disponível na [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/seated-row/vid-20084669).
 
