@@ -44,7 +44,9 @@ No plano de treino, no registro de séries e na Biblioteca, toque em **Ver movim
 
 Outras ilustrações da biblioteca foram selecionadas da RepDB para uso no app. [Exercise data by RepDB (repdb.co)](https://repdb.co) · [Licença](https://github.com/RepDB/exercise-dataset/blob/main/LICENSE-DATA.md).
 
-Os vídeos de supino com halteres, terra romeno e desenvolvimento de ombros são de Goulart no wger. Os clipes foram redimensionados e publicados sem áudio, e as miniaturas foram extraídas dos próprios vídeos. [Supino](https://wger.de/api/v2/video/194/) · [Terra romeno](https://wger.de/api/v2/video/181/) · [Desenvolvimento](https://wger.de/api/v2/video/114/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Os vídeos e as miniaturas abaixo são de Goulart no wger, sob [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Os clipes foram redimensionados e publicados sem áudio. As miniaturas foram extraídas dos vídeos.
+
+[Supino com halteres](https://wger.de/api/v2/video/194/) · [Terra romeno](https://wger.de/api/v2/video/181/) · [Desenvolvimento de ombros](https://wger.de/api/v2/video/114/) · [Rosca direta com barra](https://wger.de/api/v2/video/131/) · [Tríceps testa com barra EZ](https://wger.de/api/v2/video/61/) · [Afundo estacionário com halteres](https://wger.de/api/v2/video/208/) · [Panturrilha sem carga](https://wger.de/api/v2/video/192/) · [Remada curvada com halteres](https://wger.de/api/v2/video/98/) · [Rosca martelo](https://wger.de/api/v2/video/227/)
 
 Os demais exercícios têm guias em português no [MuscleWiki](https://musclewiki.com/pt-br/), abertos em uma nova aba a partir de **Ver movimento**. As ilustrações do app continuam disponíveis para consulta offline.
 
