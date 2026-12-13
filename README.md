@@ -44,6 +44,8 @@ No plano de treino, no registro de séries e na Biblioteca, toque em **Ver movim
 
 Outras ilustrações da biblioteca foram selecionadas da RepDB para uso no app. [Exercise data by RepDB (repdb.co)](https://repdb.co) · [Licença](https://github.com/RepDB/exercise-dataset/blob/main/LICENSE-DATA.md).
 
+Os vídeos de supino com halteres, terra romeno e desenvolvimento de ombros são de Goulart no wger. Os clipes foram redimensionados e publicados sem áudio, e as miniaturas foram extraídas dos próprios vídeos. [Supino](https://wger.de/api/v2/video/194/) · [Terra romeno](https://wger.de/api/v2/video/181/) · [Desenvolvimento](https://wger.de/api/v2/video/114/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 As ilustrações de Dead Bug são de Bryl Lim, do Workout Guide, convertidas para PNG com fundo colorido. [Fonte](https://bryllim.github.io/workout-guide/exercises/dead-bug/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 A foto do elíptico é de David Rush, da Marinha dos EUA, e está em domínio público. [Arquivo original no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_061023-N-0879R-003_Commanders_may_now_authorize_the_elliptical_trainer_as_an_alternative_testing_option_for_the_cardio_portion_of_the_Physical_Readiness_Test%27s_(PRT)_1.5_mile_run_beginning_with_the_Spring_2007_physical.jpg).
